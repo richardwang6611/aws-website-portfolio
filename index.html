@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio - AWS Learning Journey</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">
+                <h1>My Portfolio</h1>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2>Welcome to My AWS Learning Journey</h2>
+                <p>Following a progressive lesson plan to master AWS, Docker, Kubernetes, and DevOps</p>
+                <button onclick="showProgress()" class="cta-button">View Progress</button>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <h2>About This Project</h2>
+                <p>This website will evolve through 8 stages:</p>
+                <div class="stage-grid">
+                    <div class="stage-card current">
+                        <h3>Stage 1</h3>
+                        <p>Local Website & Git</p>
+                        <span class="status">Current</span>
+                    </div>
+                    <div class="stage-card">
+                        <h3>Stage 2</h3>
+                        <p>Docker Container</p>
+                        <span class="status">Upcoming</span>
+                    </div>
+                    <div class="stage-card">
+                        <h3>Stage 3</h3>
+                        <p>AWS Deployment</p>
+                        <span class="status">Upcoming</span>
+                    </div>
+                    <div class="stage-card">
+                        <h3>Stage 4</h3>
+                        <p>Terraform IaC</p>
+                        <span class="status">Upcoming</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects">
+            <div class="container">
+                <h2>Learning Progress</h2>
+                <div class="progress-container">
+                    <div class="progress-bar">
+                        <div class="progress-fill" id="progressFill"></div>
+                    </div>
+                    <p id="progressText">Stage 1: Foundation Setup - In Progress</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2>Technologies Learning</h2>
+                <div class="tech-grid">
+                    <div class="tech-item">AWS</div>
+                    <div class="tech-item">Docker</div>
+                    <div class="tech-item">Kubernetes</div>
+                    <div class="tech-item">Terraform</div>
+                    <div class="tech-item">GitHub Actions</div>
+                    <div class="tech-item">CI/CD</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2024 AWS Learning Journey. Built progressively through 8 stages.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

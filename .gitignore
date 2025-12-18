@@ -1,0 +1,49 @@
+# OS generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Dependencies (for future stages)
+node_modules/
+vendor/
+
+# Environment variables (for future stages)
+.env
+.env.local
+.env.production
+
+# Build outputs (for future stages)
+dist/
+build/
+*.tar.gz
+
+# Docker (for future stages)
+.dockerignore
+
+# Terraform (for future stages)
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+
+# AWS (for future stages)
+.aws/
+
+# Kubernetes (for future stages)
+kubeconfig
