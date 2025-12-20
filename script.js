@@ -18,12 +18,12 @@ function showProgress() {
     const progressFill = document.getElementById('progressFill');
     
     // Animate progress bar
-    progressFill.style.width = '12.5%';
+    progressFill.style.width = '37.5%';
     
     // Update text with animation
     progressText.style.opacity = '0';
     setTimeout(() => {
-        progressText.textContent = 'Stage 1 of 8 Complete: Foundation Setup ✓';
+        progressText.textContent = 'Stage 3 of 8 Complete: AWS Deployment Live! 🌐';
         progressText.style.opacity = '1';
         progressText.style.transition = 'opacity 0.5s ease';
     }, 300);
@@ -63,12 +63,13 @@ window.addEventListener('load', () => {
 });
 
 // Console message for developers
-console.log('%c🚀 AWS Learning Journey - Stage 1', 'color: #667eea; font-size: 20px; font-weight: bold;');
-console.log('%cThis website will evolve through 8 stages:', 'color: #764ba2; font-size: 14px;');
-console.log('Stage 1: Local Website & Git ✓');
-console.log('Stage 2: Docker Container (Coming Soon)');
-console.log('Stage 3: AWS Deployment (Coming Soon)');
-console.log('Stage 4: Terraform IaC (Coming Soon)');
+console.log('%c🚀 AWS Learning Journey - Stage 3 Complete!', 'color: #667eea; font-size: 20px; font-weight: bold;');
+console.log('%cWebsite now live on AWS EC2!', 'color: #28a745; font-size: 16px; font-weight: bold;');
+console.log('%cProgress through 8 stages:', 'color: #764ba2; font-size: 14px;');
+console.log('Stage 1: Local Website & Git ✅');
+console.log('Stage 2: Docker Container ✅');
+console.log('Stage 3: AWS Deployment ✅ (Current)');
+console.log('Stage 4: Terraform IaC (Next Up)');
 console.log('Stage 5: Kubernetes/EKS (Coming Soon)');
 console.log('Stage 6: CI/CD Pipeline (Coming Soon)');
 console.log('Stage 7: Performance & Monitoring (Coming Soon)');

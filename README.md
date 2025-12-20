@@ -24,37 +24,36 @@ Stage 7: + CDN, Database, Monitoring
 Stage 8: + Security, Disaster Recovery
 ```
 
-## 📁 Current Stage: Stage 1 - Foundation Setup
+## 📁 Current Stage: Stage 3 - AWS Deployment ✅
 
 ### What's Included
-- `index.html` - Main portfolio webpage
-- `style.css` - Responsive styling with modern design
+- `index.html` - Main portfolio webpage (updated with Stage 3 progress)
+- `style.css` - Responsive styling with progress indicators
 - `script.js` - Interactive JavaScript functionality
+- `Dockerfile` - Container configuration for production deployment
+- `nginx.conf` - Web server configuration
 - `README.md` - Project documentation
+
+### Current Deployment
+- **Local Development**: Open `index.html` in browser
+- **Docker Container**: `docker run -p 8080:80 aws-website-portfolio:stage2`
+- **🌐 Live on AWS**: http://98.83.39.26
 
 ### Features
 - Responsive design that works on all devices
 - Smooth scrolling navigation
-- Progress tracking for learning journey
-- Modern gradient design
+- Real-time progress tracking (now showing Stage 3 complete!)
+- Modern gradient design with completion indicators
 - Interactive elements
-
-### How to Run Locally
-1. Clone this repository
-2. Open `index.html` in your web browser
-3. Or use a local server:
-   ```bash
-   # Using Python
-   python -m http.server 8000
-   
-   # Using Node.js
-   npx serve .
-   ```
+- **Production deployment on AWS EC2**
 
 ## 🛠️ Technologies Used (Current Stage)
 - HTML5
 - CSS3 (Flexbox, Grid, Animations)
 - Vanilla JavaScript
+- **Docker & Nginx** (containerization)
+- **AWS EC2** (cloud hosting)
+- **Amazon ECR** (container registry)
 - Git for version control
 
 ## 🚀 Upcoming Stages
@@ -102,20 +101,35 @@ Stage 8: + Security, Disaster Recovery
 
 ## 📝 Progress Log
 
-### ✅ Stage 1 Completed (Current)
+### ✅ Stage 1 Completed
 - [x] Created responsive portfolio website
 - [x] Implemented modern CSS with animations
 - [x] Added interactive JavaScript functionality
 - [x] Set up Git repository and documentation
 - [x] Prepared development environment
 
-### 🔄 Next: Stage 2 - Docker Containerization
-- [ ] Create Dockerfile
-- [ ] Build and test container locally
-- [ ] Optimize with multi-stage build
-- [ ] Push to Docker Hub
+### ✅ Stage 2 Completed
+- [x] Created production-ready Dockerfile
+- [x] Configured Nginx web server
+- [x] Built and tested container locally
+- [x] Optimized with multi-stage build structure
+- [x] Added security headers and compression
+
+### ✅ Stage 3 Completed (Current)
+- [x] Pushed container to Amazon ECR
+- [x] Created AWS EC2 instance
+- [x] Configured security groups (ports 80, 22)
+- [x] Deployed website to AWS cloud
+- [x] **Website now live at: http://98.83.39.26**
+- [x] Updated website to show Stage 3 progress
+
+### 🔄 Next: Stage 4 - Infrastructure as Code (Terraform)
+- [ ] Convert manual AWS setup to Terraform
+- [ ] Version control infrastructure
+- [ ] Create multiple environments (dev/staging/prod)
+- [ ] Automate infrastructure deployment
 
 ---
 
 **Last Updated:** December 2024  
-**Current Stage:** 1 of 8 (Foundation Setup)
+**Current Stage:** 3 of 8 (AWS Deployment Complete - Live on AWS!) 🌐
